@@ -1,0 +1,7 @@
+/home/steven/fins_ws/FAST-LIVO2/src/3rdparty/sophus_lib/include/sophus/se2.h
+/home/steven/fins_ws/FAST-LIVO2/src/3rdparty/sophus_lib/include/sophus/sim3.h
+/home/steven/fins_ws/FAST-LIVO2/src/3rdparty/sophus_lib/include/sophus/so3.h
+/home/steven/fins_ws/FAST-LIVO2/src/3rdparty/sophus_lib/include/sophus/se3.h
+/home/steven/fins_ws/FAST-LIVO2/src/3rdparty/sophus_lib/include/sophus/so2.h
+/home/steven/fins_ws/FAST-LIVO2/src/3rdparty/sophus_lib/include/sophus/scso3.h
+/home/steven/fins_ws/FAST-LIVO2/src/3rdparty/sophus_lib/lib/libSophus.a
